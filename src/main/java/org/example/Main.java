@@ -23,7 +23,7 @@ public class Main {
             System.out.println("ChangedPOJO version: " + new ChangingPOJO().getVersion());
 
             EnhancedPOJO enhancedPojo = new EnhancedPOJO();
-            System.out.println("EnhancedPOJO-UpperClass enhanced: " + enhancedPojo.isEnhanced());
+            System.out.println("EnhancedPOJO enhanced: " + enhancedPojo.isEnhanced());
 
             Thread.sleep(2000L);
         } while(true);
